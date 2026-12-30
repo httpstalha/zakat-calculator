@@ -1,0 +1,14 @@
+key,value
+cash,85000
+bank_balances,640000
+gold_grams,58.32
+gold_karat,22
+silver_grams,116.64
+investments,300000
+investments_zakatable_fraction,0.4
+rental_income_held,60000
+immediate_debts,45000
+gold_rate_per_gram,24000
+silver_rate_per_gram,320
+nisab_basis,silver
+hawl_completed,true

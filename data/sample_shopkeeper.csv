@@ -1,0 +1,15 @@
+key,value
+cash,180000
+bank_balances,250000
+gold_grams,23.328
+gold_karat,22
+business_inventory,1450000
+receivables,380000
+receivables_collectible_fraction,0.85
+immediate_debts,220000
+long_term_loans,900000
+include_long_term_loans,false
+gold_rate_per_gram,24000
+silver_rate_per_gram,320
+nisab_basis,silver
+hawl_completed,true

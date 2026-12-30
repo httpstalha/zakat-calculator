@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      ZAKATCALC_PROJECT_NAME: "Zakat Calculator"
+      ZAKATCALC_NISAB_BASIS: "silver"
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"
